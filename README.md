@@ -1,0 +1,53 @@
+# Step 0. 安装Pixi包管理器
+
+要安装 pixi，您可以在终端中运行以下命令:
+
+* 可以使用 curl
+
+  ```bash
+  curl -fsSL https://pixi.sh/install.sh | sh
+  ```
+
+  或者
+
+  可以使用 wget：
+
+  ```bash
+  wget -qO- https://pixi.sh/install.sh | sh
+  ```
+
+# Step 1. 环境部署
+
+* 下载dots.ocr仓库到本地
+  
+  ```bash
+  git clone https://github.com/rednote-hilab/dots.ocr.git
+  ```
+
+* 安装所有环境依赖
+  `注意, 如果您不使用vllm进行部署, 则可以注释掉本仓库中pixi.toml中的相关配置, 以降低安装时间。`
+
+  ```bash
+  pixi i
+  ```
+  
+* 下载模型权重
+
+  ```bash
+  # 激活虚拟环境
+  pixi shell
+
+  # 进入dots.ocr的源码仓库目录
+  cd dots.ocr 
+  ```
+  
+  ```bash
+  python tools/download_model.py
+  
+  # with modelscope
+  python tools/download_model.py --type modelscope
+  ```
+
+# 部署与使用
+
+至此, 环境依赖及模型权重均以备好, 后续步骤请依据[dots.ocr官方仓库](https://github.com/rednote-hilab/dots.ocr)进行。
