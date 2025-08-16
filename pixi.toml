@@ -1,0 +1,21 @@
+[workspace]
+authors = ["LuSrackhall <3647637206@qq.com>"]
+channels = ["conda-forge"]
+name = "DotsOCR"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.12.*"
+
+[pypi-dependencies]
+dots_ocr = { path = "dots.ocr", editable = true }
+torch = { version = "==2.7.0", index = "https://download.pytorch.org/whl/cu128" }
+torchvision = { version = "==0.22.0", index = "https://download.pytorch.org/whl/cu128" }
+torchaudio = { version = "==2.7.0", index = "https://download.pytorch.org/whl/cu128" }
+# flash-attn = { url = "https://github.com/Dao-AILab/flash-attention/releases/download/v2.8.0.post2/flash_attn-2.8.0.post2+cu12torch2.7cxx11abiFALSE-cp312-cp312-linux_x86_64.whl" }
+# cxx11abi: 指的是C++11ABI, 启用了 C++11 ABI 的 PyTorch 或其他依赖库需要使用此版本。
+flash-attn = { url = "https://github.com/Dao-AILab/flash-attention/releases/download/v2.8.0.post2/flash_attn-2.8.0.post2+cu12torch2.7cxx11abiTRUE-cp312-cp312-linux_x86_64.whl" }
+vllm = { url = "https://github.com/vllm-project/vllm/releases/download/v0.9.1/vllm-0.9.1+cu126-cp38-abi3-manylinux1_x86_64.whl" }
