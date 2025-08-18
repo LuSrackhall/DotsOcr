@@ -18,7 +18,13 @@
 
 # Step 1. 环境部署
 
-* 下载dots.ocr仓库到本地
+* 下载当前依赖管理仓库到本地, 并进入此仓库
+
+  ```bash
+  git clone https://github.com/LuSrackhall/DotsOcr.git
+  ```
+
+* 下载dots.ocr源码仓库到本地
   
   ```bash
   git clone https://github.com/rednote-hilab/dots.ocr.git
