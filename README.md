@@ -39,20 +39,29 @@
   
 * 下载模型权重
 
-  ```bash
-  # 激活虚拟环境
-  pixi shell
+  * 激活虚拟环境
 
-  # 进入dots.ocr的源码仓库目录
-  cd dots.ocr 
-  ```
+    ```bash
+    pixi shell
+    ```
+
+  * 进入dots.ocr的源码仓库目录
+
+    ```bash
+    cd dots.ocr 
+    ```
   
-  ```bash
-  python tools/download_model.py
+  * 下载模型权重
+
+    ```bash
+    python tools/download_model.py
+    ```
+
+    or
   
-  # with modelscope
-  python tools/download_model.py --type modelscope
-  ```
+    ```bash
+    python tools/download_model.py --type modelscope
+    ```
 
 # 部署与使用
 
