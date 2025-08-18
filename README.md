@@ -70,3 +70,5 @@
 # 部署与使用
 
 至此, 环境依赖及模型权重均以备好, 后续步骤请依据[dots.ocr官方仓库](https://github.com/rednote-hilab/dots.ocr)进行。
+> 若Step 1 和 Step 2 的步骤您懒得手动执行, 可以考虑使用本仓库目录下的Dockerfile进行自动构建, 并同样参考官方仓库进行后续使用。
+
