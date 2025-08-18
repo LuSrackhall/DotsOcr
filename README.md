@@ -24,6 +24,10 @@
   git clone https://github.com/LuSrackhall/DotsOcr.git
   ```
 
+  ```bash
+  cd DotsOcr
+  ```
+
 * 下载dots.ocr源码仓库到本地
   
   ```bash
